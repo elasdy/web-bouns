@@ -1,0 +1,122 @@
+p{
+    color: darkmagenta;
+}
+/* selector{
+property:value;
+property:value;
+
+} */
+h1{
+font-weight: 300;  
+text-decoration: underline;
+font-size: large;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-style: oblique;
+font-variant: small-caps;
+color: blue;
+
+
+
+
+border-style: groove;
+border-color: beige;
+border-width: 10px 15px 19px 20px; 
+
+/* border:darkblue 7px double ; */
+
+
+padding: 40px 20px 30px 15px;
+
+
+
+
+margin: 40px 30px ;
+
+
+    
+
+
+
+
+   }
+.design{
+color: aqua;
+}
+
+#id{
+    color: bisque;
+}
+a:link{
+    color: white;
+    text-decoration: none;
+}
+a:visited{
+    color: red;
+}
+a:hover{
+    color: blue;
+    font-size: x-large;
+}
+a:active{
+    color: blueviolet;
+}
+body{
+    background: lightblue;
+    /* background-image: url(); */
+    /* background-repeat: no-repeat; */
+
+}
+#div1{
+background-color: greenyellow;
+
+}
+h3{
+ display: inline-block;   
+}
+h4{
+visibility: hidden;
+
+}
+.overflow{
+   border:solid black 9px;
+   width: 300px; 
+   height: 200px;
+   overflow: auto; 
+}
+.container{
+display: flex;
+background: blue;
+padding: 20px;
+margin: 10px;
+flex-direction: row;
+flex-wrap: wrap;
+/* flex-flow: row wrap; */
+height: 400px;
+justify-content: space-evenly;
+align-items: center;
+
+}
+.child1{
+    background:blueviolet;
+padding: 20px;
+margin: 10px;
+
+}
+.child2{
+    background:rgb(73, 32, 184);
+padding: 20px;
+margin: 10px;
+
+}
+.child3{
+    background:rgb(138, 14, 61);
+padding: 20px;
+margin: 10px;
+
+}
+.child4{
+    background:rgb(165, 20, 45);
+padding: 20px;
+margin: 10px;
+
+}
